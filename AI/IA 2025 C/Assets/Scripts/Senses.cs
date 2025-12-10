@@ -40,7 +40,7 @@ public class Senses : MonoBehaviour
     // Lista de GameObjects encontrados este frame
     private List<GameObject> _foundGameObjects ;
     public List<GameObject> foundGameObjects => _foundGameObjects;
-    
+
     // Vamos a detectar cosas que estén en un radio determinado.
     void DetectarTodosLosGameObjects()
     {
